@@ -37,7 +37,7 @@ Me chamo Gabriel Matt Cortes Duarte, sou do Rio de Janeiro (RJ) e graduado em Ci
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+###  Linguagens e Tecnologias
 
 <img 
     align="left" 
@@ -171,7 +171,7 @@ Me chamo Gabriel Matt Cortes Duarte, sou do Rio de Janeiro (RJ) e graduado em Ci
 <br/>
 <br/>
 
-### 📊 Estatísticas
+###  Estatísticas
 
 <p>
   <img 
